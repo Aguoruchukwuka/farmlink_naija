@@ -126,3 +126,4 @@ This release resolves the following issues that were blocking the core user flow
 6. **Role-aware routing** — `BottomNavBar` now renders different items for farmers vs buyers, with correct active indices. `NavUtils` centralises the navigation logic. `AuthGuard` optionally enforces role-based access via `allowedRoles`.
 7. **Misc** — Fixed `SyncService` field-name bug (`retryCount` → `retry_count`), `MarketProvider` now tolerates either numeric or `{price: …}` API responses and seeds Nigerian defaults when offline, `ListingProvider.refreshListingsTable` preserves locally-created unsynced listings during cloud refresh, replaced `Colors.black.withValues(...)` with `withOpacity(...)` for older-Flutter compatibility, normalised CRLF → LF across all Dart sources.
 "# farmlink_naija" 
+"# farmlink_naija" 
